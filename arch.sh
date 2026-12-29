@@ -13,16 +13,16 @@
 
 # ------------------------------------------------------------------------ #
 # Testado em:
-#   bash 4.4.19
+#   bash 5
 # ------------------------------------------------------------------------ #
 
 
 # ------------------VARIAVEIS-----------------------------------#
-SWAP=`sudo  swapoff /swapfile
-      sudo  dd if=/dev/zero of=/swapfile bs=1M count=14k status=progress
-	sudo  chmod 0600 /swapfile
-       sudo mkswap -U clear /swapfile
-      sudo swapon /swapfile`
+OFF="sudo  swapoff /swapfile"
+CREATE="sudo  dd if=/dev/zero of=/swap/swapfile bs=1M count=22k status=progress"
+PER="sudo  chmod 0600 /swapfile"
+ATIVAR=" sudo mkswap -U clear /swa/swapfil"
+LIGA="sudo swapon /swapfile"
 MENSAGEM="Install pacman"
 INSTALLPACMAN="sudo pacman -Syu php base-devel  jdk-openjdk  intellij-idea-community-edition nodejs npm discord git obs-studio vlc steam"
 MENSAGEM2="Install Pamac"
@@ -46,7 +46,11 @@ MENSAGEM_USO="
 
       -h - Menu de ajuda
       -v - Versão do programa
-      -n - create swap file
+      -off - desativa swap file
+      -cr - create volume
+      -per - liberar sistema
+      -at - ativar nas config
+      -on - ligar
       -s - install pacman
       -m - install pamac
 "
@@ -60,7 +64,11 @@ do
   case "$1" in
     -h) echo "$MENSAGEM_USO" && exit 0               ;;
     -v) echo "$VERSAO" && exit 0                     ;;
-    -n) echo "create swap file" && $SWAP   ;; 
+    -off) echo "off" && $OFF                         ;;
+    -cr) echo "create" && $CREATE                    ;;
+    -per)echo "liberaca permissao" && $PER           ;;
+    -at)echo "ativar nas config" && $ATIVAR          ;;
+    -on)echo "ativando no sistema" && %% $LIGAR      ;;
     -s) echo "install pacman" && $INSTALLPACMAN      ;;
     -m) echo "install pamac" && $INSTALLPAMAC        ;;
        *) echo "Opção inválida, valie o -h." && exit 1 ;;
