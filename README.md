@@ -1,73 +1,27 @@
-# MyConfigLinux
+Post em português
+Atualizei o arch.sh do projeto MyConfLinux para separar as operações de swap em opções mais claras:
 
-Este repositório contém scripts simples para facilitar a instalação e configuração inicial em sistemas Arch Linux e Ubuntu.
+-off — desativa o arquivo de swap
+-cr — cria o arquivo de swap
+-per — libera as permissões
+-at — ativa a configuração
+-on — liga o swap
+Além disso, a versão do script foi atualizada para v1.5. Pequenas melhorias de automação deixam a configuração inicial de sistemas Arch Linux mais organizada e fácil de usar.
 
-## Scripts incluídos
+Repositório: https://github.com/haroldosales/MyConfLinux
 
-- `arch.sh` — script para Arch Linux com opções para criar swap, instalar pacotes via `pacman` e instalar pacotes via `pamac`.
-- `installUbunt.sh` — script para Ubuntu/Debian com opções para instalar pacotes e atualizar o sistema.
+#Linux #ArchLinux #ShellScript #OpenSource #Automação #Bash
 
-## Como usar
+Post in English
+I updated arch.sh in the MyConfLinux project to separate swap-file operations into clearer command options:
 
-1. Abra o terminal no VS Code ou no sistema.
-2. Clone o repositório:
+-off — disable swap
+-cr — create the swap file
+-per — set permissions
+-at — activate the configuration
+-on — enable swap
+The script version was also updated to v1.5. These improvements make initial Arch Linux setup and system automation easier to understand and maintain.
 
-```bash
-git clone https://github.com/<seu-usuario>/MyConfLinux.git
-cd MyConfLinux
-```
+Repository: https://github.com/haroldosales/MyConfLinux
 
-3. Dê permissão de execução aos scripts, se necessário:
-
-```bash
-chmod +x arch.sh installUbunt.sh
-```
-
-## Uso do `arch.sh`
-
-```bash
-./arch.sh -h
-```
-
-Opções disponíveis:
-
-- `-h` — mostra o menu de ajuda
-- `-v` — mostra a versão do script
-- `-n` — cria um arquivo de swap
-- `-s` — instala pacotes usando `pacman`
-- `-m` — instala pacotes usando `pamac`
-
-Exemplo:
-
-```bash
-./arch.sh -m
-```
-
-## Uso do `installUbunt.sh`
-
-```bash
-./installUbunt.sh -h
-```
-
-Opções disponíveis:
-
-- `-h` — mostra o menu de ajuda
-- `-v` — mostra a versão do script
-- `-s` — instala pacotes no Ubuntu/Debian
-- `-m` — atualiza o sistema (`apt update` / `apt upgrade`)
-
-Exemplo:
-
-```bash
-./installUbunt.sh -s
-```
-
-## Observações
-
-- Execute os scripts com cuidado e revise os pacotes que serão instalados.
-- Os comandos `sudo` exigirão senha de superusuário.
-- Você pode ajustar os pacotes listados dentro dos scripts conforme sua necessidade.
-
-## Autor
-
-Haroldo Sales
+#Linux #ArchLinux #ShellScript #OpenSource #Automation #Ba
